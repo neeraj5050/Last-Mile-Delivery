@@ -1,0 +1,48 @@
+{
+  "name": "Mappls Last-Mile Delivery Driver",
+  "short_name": "Mappls Rider",
+  "description": "Smart Last-Mile Route Optimizer & Delivery Companion powered by Mappls",
+  "start_url": "/driver",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#10b981",
+  "orientation": "portrait-primary",
+  "categories": ["logistics", "business", "productivity", "navigation"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Driver Manifest",
+      "short_name": "Manifest",
+      "description": "Open Today's Delivery Manifest",
+      "url": "/driver",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Dispatcher Command",
+      "short_name": "Dispatcher",
+      "description": "Open Dispatcher Map & Optimization",
+      "url": "/",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
